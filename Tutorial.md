@@ -1,56 +1,59 @@
 Welcome to the Node Mapper user step by step guide. This tutorial will help you create your first Node Mapper graph visualization.
 
-###Step 0: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
+###Step 1: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
 
 A network graph is composed of two basic items: **Nodes** and **Edges**. In layman's terms Nodes are **Balloons** and Edges are the **Arrows** that connect the Balloons to each other.
 
-In the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml) you will see in Step 1 you will find weird concepts like Nodes, Edges, Entities, ID, Names and Type of Entity. Before you open it, read this: 
+In the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml) you will open in Step 2 you will find weird concepts like Nodes, Edges, Entities, ID, Names and Type of Entity. Before you open it, read this list to understand the lingo:
+ 
 * Nodes have a unique identifier or ID: 1, 2, 3 or A, B, C... 
 * Nodes are [Entities](https://en.wikipedia.org/wiki/Entity). 
 * A Entity can be a person, place, company, institution, place, animal, object, etc. 
 * Each Entity has a name. 
 * Edges are the links that connect two or more Nodes. 
 
-Here is how a Node with its Name and Type looks like in the Data table you will open in the Spreadsheet template in Step 2:
+Here is how a Node + Name + Type attribute looks like:
 
 Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Node)
 ------------ | -------------                    | -------------
-1            | Maria                            | Person
+1            | Ricardo Martinelli               | Person
 
-* Because Node Mapper wants to be flexible, the description of a **Type of Entity** can be very strict (choose to only use descriptions like: person, company, institution or place) or very flexible open and creative (choose other descriptions like: offshore company, proxy, drug lord, unicorn, Scientology ring leader, dark money donor, cat lover, policy wonk, sports writer, etc). 
+* Because Node Mapper wants to be open to whatever way you want to describe a Entity, a **Type of Entity** can be very strict (choose to only use type descriptions like: person, company, institution or place) or very flexible open and creative (choose other type descriptions like: offshore company, proxy, drug lord, unicorn, Scientology ring leader, dark money donor, cat lover, policy wonk, sports writer, etc). 
+
+An example:
 
 Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Node)
 ------------ | -------------                    | -------------
-2            | Peter                            | Beer Brewer
+8            | X Group                          | Offshore company
 
 
+##Step 2: The Spreadsheet template
 
-*For a much more detailed and scientific explanation about what are Nodes and Edges, see Wikipedia articles [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory) and [Network Theory](https://en.wikipedia.org/wiki/Network_theory). Go here for [what`s an Entity?](https://en.wikipedia.org/wiki/Entity)
-##Step 1: Add data to the Spreadsheet template
 * Open the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml). 
-* Understand how to organize the data in the Spreadsheet template: 
-The template has 3 pages.
-1. Data: Each entity must have an ID Column 1 add and ID (1, 2, 3 or A, B, C). Column , add the Name of the entity (person, place, organization, animal, etc.) and in the third column you add the type of entity (can be a very strict description, such as: person, company, institution... or very flexible description: offshore company, proxy, drug lord, unicorn, Scientology ring leader, etc). 
-![Page where you add id, name of the entity and the type of entity](https://www.dropbox.com/s/tuty0thjzlflzb5/Captura%20de%20pantalla%202015-08-19%2015.38.02.png?dl=0) 
-1. Connections
+The template has 3 pages:
+1. Data: Includes an ID column, a Name column, a Type of entity column like you see in the image:(https://www.dropbox.com/s/tuty0thjzlflzb5/Captura%20de%20pantalla%202015-08-19%2015.38.02.png?dl=0) 
+
+2. Connections: Includes a Source column, a Target column and a Type column. 
 ![Page where you connect two entities and detail how they are connected](https://www.dropbox.com/s/mtcuzz7nk36400h/Captura%20de%20pantalla%202015-08-19%2015.38.13.png?dl=0)
-1. Nodes
+Source is where you add the ID of a Node and Target is where you add the ID of another Node. Type is where you add the type of connection or relation. Something very important to remember is that connections can be: 
+Bidirectional: 1 and 2 are married to each other. The connection points to one another.
+Unidirectional or one way: 1 is the owner of 3. The connection points from one to the other.
+This is also called [Directed graphs and Undirected graphs](http://think-like-a-git.net/sections/graph-theory/directed-versus-undirected-graphs.html).
+
+3. Nodes: Includes a ID column where you add the unique identifier of each Entity.
 ![Page where you add each Nodes id](https://www.dropbox.com/s/0togcsmboxck8vx/Captura%20de%20pantalla%202015-08-19%2015.38.25.png?dl=0)
 
+##Step 3: Adding your own information to the Spreadsheet template
 
-the example of the template. This template has 3 pages: 
-- Data 
-- Connections 
-- Nodes 
-- Data page: 
-In this [example template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml) we just use Names of People and Organizations and Person, Company and Institution for the types of entities as you can see here: 
-2. Nodes: PENDING
-3. Connections: PENDING
+Now that you understand all the jargon
 
-
+* Replace the data of the 3 pages of the Spreadsheet template with your own data. 
+PENDING
 * Publish the spreadsheet to the web
 * Copy the url of published spreadsheet
 * Pase the url it in the url field of PENDING
 * Click on load data, choose settings, preview and save the network visualization
 * Copy the url of the network visualization to share it with others or 
 * Copy the embed code and paste it in your website
+
+For a much more detailed and scientific explanation about what are Nodes and Edges, see Wikipedia articles [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory) and [Network Theory](https://en.wikipedia.org/wiki/Network_theory). Go here for [what`s an Entity?](https://en.wikipedia.org/wiki/Entity)
