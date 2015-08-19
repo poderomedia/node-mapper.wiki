@@ -1,8 +1,9 @@
-# Welcome to the Node Mapper user step by step guide
+## Welcome to the Node Mapper user step by step guide
 This tutorial will help you create your first Node Mapper graph visualization.
 
-##First things first: What are Nodes, Edges, Entities, ID, Name and Type of Entity in Node Mapper?
-A network graph is composed of two basic items: Nodes and Edges. In layman's terms Nodes are Balloons and Edges are the Arrows that connect the Balloons to each other*.
+###First things first: What are Nodes, Edges, Entities, ID, Name and Type of Entity in Node Mapper?
+
+A network graph is composed of two basic items: **Nodes** and **Edges**. In layman's terms Nodes are **Balloons** and Edges are the **Arrows** that connect the Balloons to each other.
 
 In this Spreadsheet template 
 * Nodes have an ID: 1, 2, 3 or A, B, C... 
