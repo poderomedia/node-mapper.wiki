@@ -1,26 +1,29 @@
-## Welcome to the Node Mapper user step by step guide
-This tutorial will help you create your first Node Mapper graph visualization.
+Welcome to the Node Mapper user step by step guide. This tutorial will help you create your first Node Mapper graph visualization.
 
-###First things first: What are Nodes, Edges, Entities, ID, Name and Type of Entity in Node Mapper?
+###Step 0: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
 
 A network graph is composed of two basic items: **Nodes** and **Edges**. In layman's terms Nodes are **Balloons** and Edges are the **Arrows** that connect the Balloons to each other.
 
-In this Spreadsheet template 
-* Nodes have an ID: 1, 2, 3 or A, B, C... 
+In the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml) you will see in Step 1 you will find weird concepts like Nodes, Edges, Entities, ID, Names and Type of Entity. Before you open it, read this: 
+* Nodes have a unique identifier or ID: 1, 2, 3 or A, B, C... 
 * Nodes are [Entities](https://en.wikipedia.org/wiki/Entity). 
 * A Entity can be a person, place, company, institution, place, animal, object, etc. 
 * Each Entity has a name. 
+* Edges are the links that connect two or more Nodes. 
 
-Here is how this looks
+Here is how a Node with its Name and Type looks like in the Data table you will open in the Spreadsheet template in Step 2:
 
 Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Node)
 ------------ | -------------                    | -------------
 1            | Maria                            | Person
 
+* Because Node Mapper wants to be flexible, the description of a **Type of Entity** can be very strict (choose to only use descriptions like: person, company, institution or place) or very flexible open and creative (choose other descriptions like: offshore company, proxy, drug lord, unicorn, Scientology ring leader, dark money donor, cat lover, policy wonk, sports writer, etc). 
+
+Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Node)
+------------ | -------------                    | -------------
+2            | Peter                            | Beer Brewer
 
 
-Edges can be the links that connect two or more Nodes. 
-Type of Entity: in Node Mapper is the description or attribute (can be a very strict description, such as: person, company, institution... or very flexible description: offshore company, proxy, drug lord, unicorn, Scientology ring leader, etc). 
 
 *For a much more detailed and scientific explanation about what are Nodes and Edges, see Wikipedia articles [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory) and [Network Theory](https://en.wikipedia.org/wiki/Network_theory). Go here for [what`s an Entity?](https://en.wikipedia.org/wiki/Entity)
 ##Step 1: Add data to the Spreadsheet template
