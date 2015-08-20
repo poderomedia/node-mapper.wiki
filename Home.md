@@ -1,13 +1,12 @@
- 
+ Welcome to the **Node Mapper** wiki. In this guide you will find answers about the tool and how to use it step by step.
 
 1. [What is Node Mapper?](#what-is-node-mapper)
 2. [What problem does it solve?](#what-problem-does-it-solve)
-3. [Who is this for?](#who-is-this-for)
-2. [What is it for and what it is not for?](#what-is-it-for-and-what-it-is-not-for)
-3. [How can you use it?](#how-can-you-use-it)
-4. [How to run NodeMapper](#how-to-run-nodemapper)
-5. [How to contribute](#how-to-contribute)
-6. [Credits](#Credits)
+3. [What is the goal of this?](#what-is-the-goal-of-this)
+4. [Who is this for?](#who-is-this-for)
+5. [What is it for and what it is not for?](#what-is-it-for-and-what-it-is-not-for)
+6. [How can you use it?](#how-can-you-use-it)
+
 
 What is Node Mapper? 
 -----------
@@ -25,14 +24,17 @@ Visualizing that is powerful. It helps the story. And **it should be easier, fas
 
 We built Node Mapper for those users, so they can go from a spreadsheet to a network graph visualization in less than 15 minutes*. 
 
+What is the goal of this?
+-----------
+The goal of Node Mapper is to expand and democratize the use of data to do visual storytelling, by allowing people and organizations, that don`t have access to programmers, to create and publish network graph visualizations in a fast and simple way. This can lower the entry barrier to the use of this type of tools. It may also help people become “network visualization” savvy to learn the basic concepts to grow from here to more complex projects and tools.
 
 Who is this for? 
 -----------
-* Journalist and citizens that have questions, find the answers and publish stories with their findings.
-* Journalist who do written pieces that have to do with connections (conflicts of interest, corruption, family ties, technology trends, funding for startups, etc.) that don`t have coding skills or access to work with a programmer.
+* Journalist and citizens that have questions, find the answers and publish stories with their findings in the Internet.
+* Journalist who do written pieces that have to do with connections (conflicts of interest, corruption, family ties, technology trends, funding for startups, etc.) and don`t have coding skills or access to work with a programmer.
 * Citizens who are active on civic media and care about their communities so they report on the issues that affect them and publish stories or launch campaigns about those issues (a energy company that is messing up with the environment, a major that is working too close with a lobbyist and it`s letting a real state contractor build a building that impacts on the neighborhood, etc.)
 
-###What do users need/want to do?
+###What do the users need/want to do?
 * Visualize and share their findings about a topic with their communities in a easy fast way. 
 * Build and publish visualizations of network graphs without the aid of a programmer and do it on deadline.
 * Use visualizations of network graphs as the center piece of a story and include other contents about the network.
@@ -45,36 +47,17 @@ Who is this for?
 ###Did you do any research for this?
 Yes. A lot. In the research stage for Node Mapper we reviewed many awesome [tools for network graph visualization](https://docs.google.com/spreadsheets/u/1/d/1Xo-ehJatzmxMek6gPG0h-d7yRSuiO6_flViTQNMAku0/edit?usp=sharing) and showed them to reporters and civic advocates, who felt in general intimidated by the amount of choices provided by the tools. We conducted interviews with more than 50 people from newsrooms, Academia and civic organizations. We also checked which are the charting and timeline tools most used by journalist in small and medium newsrooms with tight budgets, to find a pattern: The most used tools include a template, a step by step guide and some basic customization options. 
 
-
-
-
-
-
-
-The **goal** of Node Mapper is to expand and democratize the use of data to do visual storytelling, by allowing people and organizations that don`t have access to programmers, to create and and publish network graph visualizations in a fast and simple way. 
-we can democratize and lower the access level to tools for journalists and citizens who dont know how to code but want to publish network graphs with stories to tell.
-
-
-
-What problem does Node Mapper solve?
+What is it for and what it is not for?
 -----------
-Building Network Graph visualizations for storytelling should be easier, faster and less complicated for people who don`t know how to code and don`t have access to work with a developer. 
-
-What is it for and what it is not for
------------
-
 This tool has some end user assumptions:
 * You know what you want to show as a network visualization.
 * You want to publish a network visualization, not analyze it.
-* You have a story to tell and including a network visualization can give your story more depth and visual context.
-* It`s designed for small network graphs (20 to 30 nodes average, around 100 nodes max. for clarity), not for big hairballs
-* It should help people show and tell relevant relations giving nodes and edges (entities and connections) weight and as much context as possible. Not give 2 very different relations the same weight. For example: conspiracy theorist believe that if you are member of the board of X, then you are part of a global secret ruling group lead by Y. Providing good examples and guidelines can help with user behaviour.
-* It should help people become “network visualization” savvy to learn the basic concepts to grow from then to more complex projects.
+* You have a story to tell. Including a network visualization can give your story more depth and visual context.
+* It`s designed for small network graphs (20 to 30 nodes average, around 100 nodes max. for clarity). 
 
 How can you use it?
 ---------------
-
-With NodeMapper you 
+You
 * Open the [spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml) 
 * Add data into the spreadsheet template 
 * Publish the spreadsheet to the web
@@ -84,26 +67,3 @@ With NodeMapper you
 * Visualize network and save it
 * Copy the url of the network visualization and share it with others or 
 * Copy the embed code and paste it in your website
-
-
-How to run Node Mapper
---------------------
-
-Build Process
-
-1. Run `npm install` to install development dependencies
-
-2. Run `gulp` (if you have gulp installed globally) else run `./node_modules/.bin/gulp`
- 
-How to contribute
---------------------
-
-Want to help us make NodeMapper awesome? Great! Please open and [issue](https://github.com/poderomedia/node-mapper/issues) for code, feature ideas, bugs, etc. 
-
-Credits
---------------------
-
-[Kevin Hu](http://kevinzenghu.com), [Manuel Aristarán](http://jazzido.com), [Miguel Paz](http://twitter.com/miguelpaz).
-
-Poderomedia would like to give a special thank you to Kevin and Manuel for contributing their time and enthusiasm to develop the first proof of concept of NodeMapper. 
-Acknowledgments go as well for their help and feedback to César Hidalgo (director of the MacroConnections Group at MIT MediaLab), Ethan Zuckerman (director of the Civic Media Group at MIT MediaLab), the 2015 Nieman fellows and the Berkman Center for Internet and Society fellows of 2015.
