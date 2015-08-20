@@ -2,7 +2,9 @@ In this tutorial you will learn how to create your first network graph visualiza
 
 Step 1: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
 -----------
-A network graph is composed of two basic items: **Nodes** and **Edges**. In layman's terms Nodes are **Balloons** and Edges are the **Arrows** that connect the Balloons to each other.
+A network graph is composed of two basic items: 
+**Nodes** and **Edges**. 
+In layman's terms Nodes are **Balloons** and Edges are the **Arrows** that connect the Balloons to each other.
 
 In the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml) you will open in Step 2 you will find weird concepts like Nodes, Edges, Entities, ID, Names and Type of Entity. Before you open it, read this list to understand the lingo:
  
