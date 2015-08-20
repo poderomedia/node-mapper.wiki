@@ -31,10 +31,13 @@ Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Nod
 
 * Open the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml). 
 The template has 3 pages:
-1. Data: Includes an ID column, a Name column, a Type of entity column like you see in the image:(https://drive.google.com/file/d/0B_s4sOV6tHLFNmZTTzdVbjVsS1U/view?usp=sharing) 
+1. Data: Includes an ID column, a Name column, a Type of entity column like you see in the image:
+
+IMAGE
 
 2. Connections: Includes a Source column, a Target column and a Type column. 
-![Page where you connect two entities and detail how they are connected](https://www.dropbox.com/s/mtcuzz7nk36400h/Captura%20de%20pantalla%202015-08-19%2015.38.13.png?dl=0)
+![Connect 2 entities in Source entity and Target entity. And add bidirectional or unidirectional connection.](https://drive.google.com/file/d/0B_s4sOV6tHLFNmZTTzdVbjVsS1U/view?usp=sharing)
+
 Source is where you add the ID of a Node and Target is where you add the ID of another Node. Type is where you add the type of connection or relation. Something very important to remember is that connections can be: 
 Bidirectional: 1 and 2 are married to each other. The connection points to one another.
 Unidirectional or one way: 1 is the owner of 3. The connection points from one to the other.
