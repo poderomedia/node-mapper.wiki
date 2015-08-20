@@ -1,6 +1,6 @@
-In this tutorial you will learn how to create your first network graph visualization with **Node Mapper**.
+Learn how to create your first network graph visualization with **Node Mapper**.
 
-Step 1: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
+Step 1: Understanding Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
 -----------
 A network graph is composed of two basic items: 
 
