@@ -3,7 +3,6 @@
 1. [What is Node Mapper?](#what-is-node-mapper)
 2. [What problem does it solve?](#what-problem-does-it-solve)
 3. [Who is this for?](#who-is-this-for)
-
 2. [What is it for and what it is not for?](#what-is-it-for-and-what-it-is-not-for)
 3. [How can you use it?](#how-can-you-use-it)
 4. [How to run NodeMapper](#how-to-run-nodemapper)
@@ -17,19 +16,15 @@ What is Node Mapper?
 What problem does it solve?
 -----------
 Building network graph visualizations for storytelling requires skillful developers, designers and resources that not all newsrooms and civic organizations have access to. 
- 
-This is something that we learned at [Poderopedia.org](www.poderopedia.org) - a data journalism platform and community that maps who is who in business and politics to show conflicts of interest -, from speaking and working with journalists and activists from small and medium organizations in Latin America, the U.S., Europe, Africa and Asia, which are driven by pressing questions, willing to do the work to find the answers and tell their discoveries to their communities in pursue of change. 
 
-Usually their stories look at who is connected to whom and in which way in order to understand hidden relations that can unlock newsworthy meanings of apparently unrelated events. Visualizing that, is powerful. It helps the story. And **it should be easier, faster and less complicated** for people who don`t know how to code.
+This is something that we learned at [Poderopedia.org](www.poderopedia.org) - a data journalism platform and community that maps who is who in business and politics to show conflicts of interest -, from speaking and working with journalists and activists from small and medium organizations in Latin America, the U.S., Europe, Africa and Asia, all of which are driven by pressing questions in pursue of change. 
 
-However, when we show the vast set of existing [tools for network graph visualization](https://docs.google.com/spreadsheets/u/1/d/1Xo-ehJatzmxMek6gPG0h-d7yRSuiO6_flViTQNMAku0/edit?usp=sharing) to reporters and civic advocates, the look on their faces reflects their sense of urgency and lack of digital literacy. 
+Usually their stories look at who is connected to whom and in which way in order to understand hidden relations that can unlock newsworthy meanings of apparently unrelated events. 
 
-That is why we built Node Mapper. So you can go from a spreadsheet to a network graph visualization in less than 15 minutes. 
+Visualizing that is powerful. It helps the story. And **it should be easier, faster and less complicated for people who don`t know how to code**.
 
+We built Node Mapper for those users, so they can go from a spreadsheet to a network graph visualization in less than 15 minutes*. 
 
-
-The **goal** of Node Mapper is to expand and democratize the use of data to do visual storytelling, by allowing people and organizations that don`t have access to programmers, to create and and publish network graph visualizations in a fast and simple way. 
-we can democratize and lower the access level to tools for journalists and citizens who dont know how to code but want to publish network graphs with stories to tell.
 
 Who is this for? 
 -----------
@@ -48,7 +43,17 @@ Who is this for?
 * Users are not interested in displaying Big Data. No hairballs.
 
 ###Did you do any research for this?
-Yes. A lot. In the research stage for Node Mapper we reviewed many awesome tools and interviewed more than 50 people from newsrooms, Academia and civic organizations. We also checked which are the charting and timeline tools most used by journalist in small and medium newsrooms with tight budgets, to find a pattern: The most used tools include a template, a step by step guide and some basic customization options. 
+Yes. A lot. In the research stage for Node Mapper we reviewed many awesome [tools for network graph visualization](https://docs.google.com/spreadsheets/u/1/d/1Xo-ehJatzmxMek6gPG0h-d7yRSuiO6_flViTQNMAku0/edit?usp=sharing) and showed them to reporters and civic advocates, who felt in general intimidated by the amount of choices provided by the tools. We conducted interviews with more than 50 people from newsrooms, Academia and civic organizations. We also checked which are the charting and timeline tools most used by journalist in small and medium newsrooms with tight budgets, to find a pattern: The most used tools include a template, a step by step guide and some basic customization options. 
+
+
+
+
+
+
+
+The **goal** of Node Mapper is to expand and democratize the use of data to do visual storytelling, by allowing people and organizations that don`t have access to programmers, to create and and publish network graph visualizations in a fast and simple way. 
+we can democratize and lower the access level to tools for journalists and citizens who dont know how to code but want to publish network graphs with stories to tell.
+
 
 
 What problem does Node Mapper solve?
