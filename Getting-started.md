@@ -1,4 +1,4 @@
-Welcome to the Node Mapper user step by step guide. This tutorial will help you create your first Node Mapper graph visualization.
+In this tutorial you will learn how to you create your first Node Mapper graph visualization.
 
 ###Step 1: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
 
