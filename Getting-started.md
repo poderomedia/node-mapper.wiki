@@ -47,8 +47,12 @@ Source is where you add the ID of a Node and Target is where you add the ID of a
 Bidirectional: 1 and 2 are married to each other. The connection points to one another.
 Unidirectional or one way: 1 is the owner of 3. The connection points from one to the other.
 This is also called [Directed graphs and Undirected graphs](http://think-like-a-git.net/sections/graph-theory/directed-versus-undirected-graphs.html).
+
 Example image: 
 ![Example image](http://www.stoimen.com/blog/wp-content/uploads/2012/08/2.-Directed-Graph.png)
+
+[Image source](http://www.stoimen.com/blog/wp-content/uploads/2012/08/2.-Directed-Graph.png)
+
 
 3. Nodes: Includes a ID column where you add the unique identifier of each Entity.
 ![Page where you add each Nodes id](https://www.dropbox.com/s/0togcsmboxck8vx/Captura%20de%20pantalla%202015-08-19%2015.38.25.png?dl=0)
