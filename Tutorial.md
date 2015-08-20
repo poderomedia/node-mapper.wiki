@@ -31,7 +31,7 @@ Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Nod
 
 * Open the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml). 
 The template has 3 pages:
-1. Data: Includes an ID column, a Name column, a Type of entity column like you see in the image:(https://www.dropbox.com/s/tuty0thjzlflzb5/Captura%20de%20pantalla%202015-08-19%2015.38.02.png?dl=0) 
+1. Data: Includes an ID column, a Name column, a Type of entity column like you see in the image:(https://drive.google.com/file/d/0B_s4sOV6tHLFNmZTTzdVbjVsS1U/view?usp=sharing) 
 
 2. Connections: Includes a Source column, a Target column and a Type column. 
 ![Page where you connect two entities and detail how they are connected](https://www.dropbox.com/s/mtcuzz7nk36400h/Captura%20de%20pantalla%202015-08-19%2015.38.13.png?dl=0)
