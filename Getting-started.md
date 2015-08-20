@@ -1,7 +1,7 @@
-In this tutorial you will learn how to you create your first Node Mapper graph visualization.
+In this tutorial you will learn how to create your first network graph visualization with **Node Mapper**.
 
-###Step 1: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
-
+Step 1: Understanding what are Nodes, Edges, Entities, ID, Names and Type of Entity in Node Mapper
+-----------
 A network graph is composed of two basic items: **Nodes** and **Edges**. In layman's terms Nodes are **Balloons** and Edges are the **Arrows** that connect the Balloons to each other.
 
 In the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml) you will open in Step 2 you will find weird concepts like Nodes, Edges, Entities, ID, Names and Type of Entity. Before you open it, read this list to understand the lingo:
@@ -27,7 +27,8 @@ Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Nod
 8            | X Group                          | Offshore company
 
 
-##Step 2: The Spreadsheet template
+Step 2: The Spreadsheet template
+-----------
 
 * Open the [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ozfvHPGlDLIE2idxnj2iDg2H_ZLJYxtgwSgjCKGfnUw/pubhtml). 
 The template has 3 pages:
@@ -46,9 +47,10 @@ This is also called [Directed graphs and Undirected graphs](http://think-like-a-
 3. Nodes: Includes a ID column where you add the unique identifier of each Entity.
 ![Page where you add each Nodes id](https://www.dropbox.com/s/0togcsmboxck8vx/Captura%20de%20pantalla%202015-08-19%2015.38.25.png?dl=0)
 
-##Step 3: Adding your own information to the Spreadsheet template
+Step 3: Adding your own information to the Spreadsheet template
+-----------
 
-Now that you understand all the jargon
+Now that you understand all the jargon. PENDING::::::::
 
 * Replace the data of the 3 pages of the Spreadsheet template with your own data. 
 PENDING
