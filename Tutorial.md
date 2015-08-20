@@ -33,7 +33,7 @@ Node ID      | Name of Entity (or name of Node) | Type of Entity (or type of Nod
 The template has 3 pages:
 1. Data: Includes an ID column, a Name column, a Type of entity column like you see in the image:
 
-IMAGE
+![](https://flic.kr/p/xzwtyH)
 
 2. Connections: Includes a Source column, a Target column and a Type column. 
 ![Connect 2 entities in Source entity and Target entity. And add bidirectional or unidirectional connection.](https://drive.google.com/file/d/0B_s4sOV6tHLFNmZTTzdVbjVsS1U/view?usp=sharing)
