@@ -18,7 +18,7 @@ Building network graph visualizations for storytelling requires skillful develop
 
 This is something that we learned at [Poderopedia.org](www.poderopedia.org) - a international data journalism platform and community that maps who is who in business and politics to show conflicts of interest and make your reporting easier -, from speaking and working with journalists and activists from small and medium organizations in Latin America, the U.S., Europe, Africa and Asia, all of which are driven by pressing investigative questions in pursue of change. 
 
-Usually their stories look at who is connected to whom and in which way in order to understand hidden relations that can unlock newsworthy meanings of apparently unrelated events. 
+Usually their reporting and stories include finding out who is connected to whom or to which organization and in which way in order to understand hidden relations that can unlock newsworthy meanings of apparently unrelated events. 
 
 Visualizing that is powerful. It helps the story. And **it should be easier, faster and less complicated for people who don`t know how to code**.
 
