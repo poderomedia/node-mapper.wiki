@@ -34,7 +34,8 @@ Who is this for?
 * Journalist who do written pieces that have to do with connections (conflicts of interest, corruption, family ties, technology trends, funding for startups, etc.) and don`t have coding skills or access to work with a programmer.
 * Citizens who are active on civic media and care about their communities so they report on the issues that affect them and publish stories or launch campaigns about those issues (a energy company that is messing up with the environment, a major that is working too close with a lobbyist and it`s letting a real state contractor build a building that impacts on the neighborhood, etc.)
 
-###What do the users need/want to do?
+What do the users need/want to do?
+-----------
 * Visualize and share their findings about a topic with their communities in a easy fast way. 
 * Build and publish visualizations of network graphs without the aid of a programmer and do it on deadline.
 * Use visualizations of network graphs as the center piece of a story and include other contents about the network.
@@ -44,7 +45,8 @@ Who is this for?
 * Don`t want to use the tool for forensic analysis
 * Users are not interested in displaying Big Data. No hairballs.
 
-###Did you do any research for this?
+Did you do any research for this?
+-----------
 Yes. A lot. In the research stage for Node Mapper we reviewed many awesome [tools for network graph visualization](https://docs.google.com/spreadsheets/u/1/d/1Xo-ehJatzmxMek6gPG0h-d7yRSuiO6_flViTQNMAku0/edit?usp=sharing) and showed them to reporters and civic advocates, who felt in general intimidated by the amount of choices provided by the tools. We conducted interviews with more than 50 people from newsrooms, Academia and civic organizations. We also checked which are the charting and timeline tools most used by journalist in small and medium newsrooms with tight budgets, to find a pattern: The most used tools include a template, a step by step guide and some basic customization options. 
 
 What is it for and what it is not for?
